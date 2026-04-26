@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>🔐 Password Checker</h1>
+    <p class="subtitle">Check strength & generate secure passwords</p>
+
+    <!-- Check Section -->
+    <div class="section">
+      <label>Enter Password</label>
+      <div class="input-row">
+        <input type="password" id="passwordInput" placeholder="Type your password..." />
+        <button id="toggleBtn">👁️</button>
+      </div>
+
+      <div class="strength-bar-bg">
+        <div class="strength-bar" id="strengthBar"></div>
+      </div>
+
+      <p class="strength-label" id="strengthLabel">Enter a password above</p>
+
+      <ul class="tips" id="tips"></ul>
+    </div>
+
+    <!-- Generate Section -->
+    <div class="section">
+      <label>Generate Strong Password</label>
+      <div class="options-row">
+        <span>Length: <strong id="lengthVal">16</strong></span>
+        <input type="range" id="lengthSlider" min="8" max="32" value="16" />
+      </div>
+      <div class="checkbox-row">
+        <input type="checkbox" id="symbols" checked />
+        <label for="symbols">Include symbols (!@#$%)</label>
+      </div>
+      <button class="gen-btn" id="generateBtn">⚡ Generate Password</button>
+      <div class="generated-box" id="generatedBox">
+        <span id="generatedPassword">—</span>
+        <button id="copyBtn">📋 Copy</button>
+      </div>
+      <p class="copy-msg" id="copyMsg"></p>
+    </div>
+
+    <p class="footer">Developed by <strong>Umair Ali</strong> — SZABIST Islamabad</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
